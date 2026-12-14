@@ -17,7 +17,7 @@
 
 ---
 
-## 🏆 Awards
+## 🏆 Awards & Honors
 
 | Year | Competition | Result | Role |
 |---|---|---|---|
@@ -28,6 +28,8 @@
 | 2025 | [4th International Student EV Autonomous Driving Competition](https://github.com/JaGyeong1024/2025-Clothoid-R-Perception-JEJU) | [**2nd place** · Jeju Nat'l Univ. President's Award](assets/awards/2025-international-student-ev-autonomous-driving.pdf) | Perception&nbsp;lead |
 | 2024 | [AUTORACE](https://github.com/JaGyeong1024/2024-AUTORACE) | [**1st place** · Minister of Education Award](assets/awards/2024-autorace.pdf) | Member |
 | 2024 | Autonomous Robot Race | [**2nd place** (최우수상)](assets/awards/2024-autonomous-robot-race.pdf) | Member |
+
+**Honors** · 2026 [KSAE President's Award](assets/awards/2026-ksae-presidents-award.pdf) (한국자동차공학회장상) <sub>Korean Society of Automotive Engineers · for academic excellence in automotive engineering</sub>
 
 ---
 
