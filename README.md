@@ -23,7 +23,7 @@
 |---|---|---|---|
 | 2026 | [5th Chungbuk AI Achievement Presentation](https://github.com/JaGyeong1024/Multi-Rover-Localization-and-Factory-Control) <sub>Chungbuk AI Industry Association</sub> | [**3rd place** (장려상)](assets/awards/2026-chungbuk-ai-achievement-presentation.pdf) | Team&nbsp;lead |
 | 2026 | [Capstone Design Competition](https://github.com/JaGyeong1024/Multi-Rover-Localization-and-Factory-Control) <sub>CBNU · College of Electrical &amp; Computer Engineering</sub> | [**2nd place** (최우수상)](assets/awards/2026-capstone-design.pdf) | Team&nbsp;lead |
-| 2026 | [SEA:ME Hackathon](https://github.com/JaGyeong1024/SEA-ME-Hackathon-Clothoid-S) | **Technology Award** | Team&nbsp;lead |
+| 2026 | [SEA:ME Hackathon](https://github.com/JaGyeong1024/SEA-ME-Hackathon-Clothoid-S) | [**Technology Award** (기술상)](assets/awards/2026-seame-hackathon.pdf) | Team&nbsp;lead |
 | 2025 | Autonomous Driving Racing Competition <sub>CBNU · intramural</sub> | [**1st place** (최우수상)](assets/awards/2025-autonomous-driving-racing.pdf) | Perception&nbsp;lead |
 | 2025 | [4th International Student EV Autonomous Driving Competition](https://github.com/JaGyeong1024/2025-Clothoid-R-Perception-JEJU) | [**2nd place** · Jeju Nat'l Univ. President's Award](assets/awards/2025-international-student-ev-autonomous-driving.pdf) | Perception&nbsp;lead |
 | 2024 | [AUTORACE](https://github.com/JaGyeong1024/2024-AUTORACE) | [**1st place** · Minister of Education Award](assets/awards/2024-autorace.pdf) | Member |
